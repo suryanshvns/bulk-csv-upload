@@ -1,0 +1,7 @@
+id,name,email,department,hire_date,salary
+1,Alice Johnson,alice.j@example.com,Engineering,2022-03-15,95000
+2,Bob Smith,bob.smith@example.com,Sales,2021-11-01,78000
+3,Carol Davis,carol.d@example.com,Engineering,2023-01-20,102000
+4,David Wilson,d.wilson@example.com,HR,2020-07-08,72000
+5,Eva Martinez,eva.m@example.com,Marketing,2024-02-01,88000
+6,Frank Lee,frank.lee@example.com,Engineering,2019-05-12,115000
